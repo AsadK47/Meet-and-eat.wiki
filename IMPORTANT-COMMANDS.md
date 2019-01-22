@@ -3,3 +3,4 @@ This is a list of the important commands that we have learnt during the process 
 - bundle install
 - rails db:setup
 - rails db:migrate
+- travis encrypt $(heroku auth:token) --add deploy.api_key
