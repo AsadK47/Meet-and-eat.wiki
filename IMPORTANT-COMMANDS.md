@@ -16,7 +16,7 @@ then simply run the following command to migrate the database from the schema in
 ```
 heroku run rake db:migrate
 ```
-
+---------------------------------------------------------------------------------------------------------------------------
 Alternative options for Heroku:
 
 If you realise that the database on heroku is empty and want to push your local one to the front, then run the following commands below
