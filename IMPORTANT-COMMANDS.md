@@ -1,3 +1,5 @@
+# General Heroku fixes
+
 This is a list of the important commands that we have learnt during the process in no particular order. They will be included in the README.md at the end.
 
 - bundle install
@@ -16,8 +18,8 @@ then simply run the following command to migrate the database from the schema in
 ```
 heroku run rake db:migrate
 ```
----------------------------------------------------------------------------------------------------------------------------
-Alternative options for Heroku:
+
+# Alternative options for Heroku:
 
 If you realise that the database on heroku is empty and want to push your local one to the front, then run the following commands below
 ```
