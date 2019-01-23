@@ -26,3 +26,16 @@ If you realise that the database on heroku is empty and want to push your local 
 Heroku pg:reset
 heroku pg:push name_of_database_to_be_pushed DATABASE_URL
 ```
+# Running the API Key
+
+Delete credentials.yml.enc
+
+Paste this into the terminal
+```
+EDITOR="atom --wait" rails credentials:edit
+```
+- If need be, replace the editor with one of your choice for example, subl (which is short for sublime text)
+
+In the credentials below secret base type:
+google_maps_api_key: xxx
+Replace the x's with either your own API key or ask Asad
