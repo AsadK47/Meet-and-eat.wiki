@@ -26,7 +26,7 @@ If you realise that the database on heroku is empty and want to push your local 
 Heroku pg:reset
 heroku pg:push name_of_database_to_be_pushed DATABASE_URL
 ```
-# Running the API Key in credentials
+# Running the API Key in credentials (not recommended)
 
 Delete credentials.yml.enc
 
@@ -38,7 +38,12 @@ EDITOR="atom --wait" rails credentials:edit
 
 In the credentials below secret base type:
 google_maps_api_key: xxx
-Replace the x's with either your own API key or ask Asad
+Replace the x's with either your own API key or ask a member of the team
+
+**Warning**
+
+This method is not recommended as each time you do a git pull you will need to delete the credentials.yml.enc file and recreate it by running ```EDITOR="atom --wait" rails credentials:edit``` and pasting the key in the credentials
+
 
 # Running the API key with the figaro gem (recommended)
 
