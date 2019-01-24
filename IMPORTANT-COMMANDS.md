@@ -26,7 +26,7 @@ If you realise that the database on heroku is empty and want to push your local 
 Heroku pg:reset
 heroku pg:push name_of_database_to_be_pushed DATABASE_URL
 ```
-# Running the API Key
+# Running the API Key in credentials
 
 Delete credentials.yml.enc
 
@@ -39,6 +39,20 @@ EDITOR="atom --wait" rails credentials:edit
 In the credentials below secret base type:
 google_maps_api_key: xxx
 Replace the x's with either your own API key or ask Asad
+
+# Running the API key with the figaro gem (recommended)
+
+To get the api key up and running, please run ```bundle install``` which will make sure you have all the gem installed.
+
+Then you will need to run ```bundle exec figaro install``` which will create an application.yml file and this file will be automatically .gitignored.
+
+This is important as you will not be pushing this file to github but you can safely add the google api key by copying the code in below.
+
+```
+google_maps_api_key: xxx
+```
+
+Please ask a member of the team for the api key, otherwise you can even use your own if you own one.
 
 # Heroku build pack bundler 2.0 error
 Use this to reset heroku back to normal buildpack
