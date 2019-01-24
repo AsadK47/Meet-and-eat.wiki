@@ -39,3 +39,13 @@ EDITOR="atom --wait" rails credentials:edit
 In the credentials below secret base type:
 google_maps_api_key: xxx
 Replace the x's with either your own API key or ask Asad
+
+# Heroku build pack bundler 2.0 error
+Use this to reset heroku back to normal buildpack
+```
+heroku buildpacks:set https://github.com/heroku/heroku-buildpack-ruby.git
+```
+Use this one to upgrade it to 2.0
+```
+heroku buildpacks:set https://github.com/bundler/heroku-buildpack-bundler2
+```
